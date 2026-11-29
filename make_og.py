@@ -96,7 +96,7 @@ assert b2[2] < mx0 + 40, "wordmark touches fruit"
 
 # subline — two short lines, both must clear the fruit zone (x < mx0)
 subf = SERIF(38, bold=False)
-sub_lines = ["Mango sticky rice  ·  Crepes  ·  Panini", "Vietnamese coffee  ·  Matcha  ·  Boba  ·  Smoothies"]
+sub_lines = ["Mango sticky rice  ·  Crepes  ·  Panini", "Smoothies  ·  Coffee  ·  Matcha  ·  Boba"]
 sbox_top = None
 for i, line in enumerate(sub_lines):
     box = dr.textbbox((72, 415 + i * 52), line, font=subf)
