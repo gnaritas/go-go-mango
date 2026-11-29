@@ -94,12 +94,18 @@ assert b1[3] < 270 and b2[1] > 265, "line spacing broken"
 # fruit/wordmark clearance
 assert b2[2] < mx0 + 40, "wordmark touches fruit"
 
-# subline
-subf = SERIF(40, bold=False)
-sbox = dr.textbbox((72, 428), "Mango sticky rice · Crepes · Panini · The cold bar", font=subf)
-dr.text((72, 428), "Mango sticky rice · Crepes · Panini · The cold bar", font=subf, fill=(235, 228, 210))
-assert sbox[2] < 1140, "subline overruns width"
-assert sbox[1] > b2[3] + 10, "subline touches wordmark"
+# subline — two short lines, both must clear the fruit zone (x < mx0)
+subf = SERIF(38, bold=False)
+sub_lines = ["Mango sticky rice  ·  Crepes  ·  Panini", "Vietnamese coffee  ·  Matcha  ·  Boba  ·  Smoothies"]
+sbox_top = None
+for i, line in enumerate(sub_lines):
+    box = dr.textbbox((72, 415 + i * 52), line, font=subf)
+    dr.text((72, 415 + i * 52), line, font=subf, fill=(235, 228, 210))
+    assert box[2] < mx0 - 20, f"subline {i} overruns fruit zone: {box[2]}"
+    if sbox_top is None:
+        sbox_top = box
+    assert box[1] > b2[3] + 10, "subline touches wordmark"
+sbox = dr.textbbox((72, 415), "Mango sticky rice  ·  Crepes  ·  Panini", font=subf)
 
 # address rail
 dr.rectangle((0, 545, W, H), fill=(20, 40, 28))

@@ -111,7 +111,7 @@ footer.foot{background:var(--leaf);color:#dfe8dc;margin-top:0}
 .footline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid rgba(251,243,227,.16);padding:16px 22px 26px;font-size:.82rem;color:#a9bcaf}
 .footline a{color:#cfdac6}
 
-.utils{padding:70px 0 84px;max-width:640px}
+.utils{padding:70px 22px 84px;max-width:686px}
 .center{padding:84px 22px;text-align:center}
 .center h1{margin-bottom:12px}
 .center p{color:var(--dim);margin:0 0 24px}
