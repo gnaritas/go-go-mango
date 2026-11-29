@@ -104,7 +104,7 @@ assert sbox[1] > b2[3] + 10, "subline touches wordmark"
 # address rail
 dr.rectangle((0, 545, W, H), fill=(20, 40, 28))
 rf = MONO(21)
-r1 = "4415 FAUNTLE ROY WAY SW   ·   TUE–SUN FROM 10 A.M.   ·   CLOSED MONDAYS"
+r1 = "4415 FAUNTLEROY WAY SW   ·   TUE–SUN FROM 10 A.M.   ·   CLOSED MONDAYS"
 rbox = dr.textbbox((72, 570), r1, font=rf)
 dr.text((72, 570), r1, font=rf, fill=DIMRX)
 assert rbox[2] < 1140 and rbox[3] < 622, "rail text fit"
