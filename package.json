@@ -1,0 +1,9 @@
+{
+  "name": "go-go-mango-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Go Go Mango — West Seattle Triangle, Seattle WA — Southeast Asian-inspired cafe (template v2)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
