@@ -98,7 +98,8 @@ h3{font-family:var(--serif);font-weight:700;font-size:1.22rem;margin:0 0 8px}
 
 .form{display:grid;gap:16px;max-width:560px}
 .form label{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);display:grid;gap:6px}
-.form input,.form textarea{font:inherit;font-family:var(--sans);padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);width:100%}
+.form input,.form textarea,.form select{font:inherit;font-family:var(--sans);padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);width:100%}
+.form select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--dim) 50%),linear-gradient(135deg,var(--dim) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
 .form textarea{min-height:130px;resize:vertical}
 .form button{margin-top:6px;justify-self:start}
 .privacy-note{font-size:.85rem;color:var(--faint);max-width:520px;margin:14px 0 0}
